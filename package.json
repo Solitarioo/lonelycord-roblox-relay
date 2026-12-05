@@ -1,0 +1,24 @@
+﻿{
+  "name": "lonelycord-roblox-relay",
+  "version": "1.0.0",
+  "description": "Self-hosted webhook relay and Luau HttpService client for Roblox Studio game developers.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "roblox",
+    "roblox-studio",
+    "luau",
+    "webhook",
+    "discord",
+    "lonelycord",
+    "telemetry"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
